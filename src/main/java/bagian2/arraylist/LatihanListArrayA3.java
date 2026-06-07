@@ -9,7 +9,7 @@ public class LatihanListArrayA3 {
         nama.add("Arti");
         nama.add("Badi");
         nama.add("Duka");
-        nama.add("Arka");
+        nama.add("Adika");
         nama.add("Gado");
         nama.add("Ardi");
         System.out.println("Nama Awal Dengan A =");
